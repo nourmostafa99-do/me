@@ -1,0 +1,805 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    border-radius: 30px;
+    box-shadow: 5px 5px 15px gray;
+    width: 90%;
+}
+
+.a {
+    color: rgb(42, 151, 225);
+}
+
+.m1 {
+    margin-top: 80px;
+    margin-left: 100px;
+}
+
+.m {
+    display: flex;
+    margin-top: 50px;
+}
+
+
+
+.l {
+    margin-left: 300px;
+    display: flex;
+    gap: 15px;
+}
+
+.nour {
+    text-align: center;
+    color: white;
+    background-color: black;
+    opacity: .8;
+
+
+    height: 130vmin;
+    padding: 400px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 15px gray;
+    position: fixed;
+    position: inherit;
+
+
+
+
+}
+
+.btnp {
+    
+
+}
+
+body {
+    background: url(img/bg.jpg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: cover;
+
+
+
+}
+
+
+.a {
+    color: #000;
+}
+
+.about {
+    height: 20vh;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.no {
+    width: 450px;
+    height: 600px;
+    border-radius: 30px;
+    box-shadow: 10px 10px 10px 2px rgb(40, 40, 40);
+    margin-left: 10px;
+    transform: 3s;
+}
+
+.no:hover {
+    transform: scale(1.05);
+}
+
+.big {
+    display: flex;
+    gap: 30px;
+    margin-left: 40px;
+}
+
+.v {
+    margin: 500px;
+}
+
+.v1 {
+    transform: 3s;
+}
+
+h3 {
+    transform: 3s;
+}
+
+h3:hover {
+    transform: scale(1.05);
+}
+
+.q {
+    color: rgb(71, 98, 178);
+}
+
+.t {
+    color: tomato;
+}
+
+.z {
+    color: red;
+}
+
+hr {
+    opacity: .3;
+
+}
+
+.pro {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(183, 218, 126);
+}
+
+/* Skills Section CSS */
+.skills {
+    width: 60%;
+    margin: 80px auto;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display: grid;
+}
+
+.skills h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.skill1,
+.skill2,
+.skill3,
+.skill4 {
+    margin-bottom: 25px;
+
+}
+
+.skill1,
+.skill2,
+.skill3,
+.skill4 span {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.progress {
+    background: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 20px;
+    transform: 3s;
+}
+
+.progress:hover {
+    transform: scale(1.05);
+}
+
+.progress-bar {
+    height: 100%;
+    line-height: 20px;
+    color: #fff;
+    text-align: right;
+    padding-right: 10px;
+    font-size: 12px;
+    border-radius: 20px;
+}
+
+
+.html {
+    width: 100%;
+    background: #007bff;
+    transform: 3s;
+}
+
+.css:hover,
+.html:hover,
+.bootstrap:hover,
+.js:hover {
+    transform: scale(1.05);
+}
+
+.css {
+    width: 95%;
+    background: #28a745;
+    transform: 3s;
+}
+
+.bootstrap {
+    width: 85%;
+    background: #17a2b8;
+    transform: 3s;
+}
+
+.js {
+    width: 80%;
+    background: #ffc107;
+    color: #000;
+    transform: 3s;
+}
+
+#btna {
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: #ebe5e5ff;
+}
+
+#card {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    margin-bottom: 50px;
+    transform: 3s;
+    padding: 10px;
+}
+
+#card img {
+    width: 500px;
+    display: flex;
+    border-radius: 10px;
+    gap: 10px;
+
+}
+
+.cerd2 {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    transform: 3s;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.card2 img {
+    border-radius: 10px;
+    width: 500px;
+}
+
+.uoi {
+    background: linear-gradient(rgb(86, 93, 159), rgb(39, 111, 220), rgb(99, 155, 198), rgb(79, 162, 175));
+    padding: 0px;
+    width: 100%;
+}
+
+.card2:hover {
+    transform: scale(1.09);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#card img:hover {
+    transform: scale(1.09);
+    transition: transform 0.3s ease;
+}
+
+.card1:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card2:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+
+
+
+
+
+
+.btn {
+    background: red;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 8px;
+    background: red;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+
+
+
+#footer {
+    text-align: center;
+    padding: 20px;
+
+    margin-top: 200px;
+    box-shadow: 5px 5px 15px gray;
+    border-radius: 30px;
+}
+
+
+.nour {
+    animation: no 3s infinite;
+    animation: noour 2s ease;
+}
+
+@keyframes no {
+    0% {
+        color: white;
+    }
+
+    50% {
+        color: rgb(250, 64, 47);
+    }
+
+    100% {
+        color: rgb(161, 138, 128);
+    }
+}
+
+.nour h1 {
+    animation: noon 3s ease;
+}
+
+@keyframes noon {
+    0% {
+        transform: scale(0.5);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+@keyframes noour {
+    from {
+        transform: translateX(-1200px);
+    }
+
+    to {
+        opacity: 1px;
+        transform: translateX(0px);
+    }
+
+}
+
+.v1 {
+    animation: v2 2s forwards;
+}
+
+@keyframes v2 {
+    from {
+        transform: translatex(-1200px);
+    }
+
+    to {
+        opacity: 2px;
+        transform: translatex(0px);
+    }
+
+}
+
+.v2 {
+    animation: v3 2s ease;
+}
+
+@keyframes v3 {
+    from {
+        transform: translatex(800px);
+    }
+
+    to {
+        opacity: 1px;
+        transform: translatex(0px);
+    }
+
+}
+
+.skill1 {
+    animation: o 4s ease;
+}
+
+@keyframes o {
+    from {
+        transform: translateY(-1200px);
+    }
+
+    to {
+        opacity: 1px;
+        transform: translateY(0px);
+    }
+
+}
+
+.skill2 {
+    animation: o2 3s ease;
+}
+
+@keyframes o2 {
+    from {
+        transform: translateY(-1200px);
+    }
+
+    to {
+        opacity: 3px;
+        transform: translateY(0px);
+    }
+
+}
+
+.skill3 {
+    animation: o3 2s ease;
+}
+
+@keyframes o3 {
+    from {
+        transform: translateY(-1200px);
+    }
+
+    to {
+        opacity: 1px;
+        transform: translateY(0px);
+    }
+
+}
+
+.skill4 {
+    animation: o4 1s ease;
+}
+
+@keyframes o4 {
+    from {
+        transform: translateY(-1200px);
+    }
+
+    to {
+        opacity: 1px;
+        transform: translateY(0px);
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+.skills-btn {
+    position: relative;
+    padding: 14px 35px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fff;
+    background: transparent;
+    border: 2px solid #38bdf8;
+    border-radius: 30px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: color 0.4s ease;
+    box-shadow: 5px 5px 15px rgb(148, 92, 92);
+}
+
+
+.skills-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #38bdf8;
+    transition: 0.4s ease;
+    z-index: -1;
+}
+
+
+.skills-btn:hover::before {
+    left: 0;
+}
+
+.skills-btn:hover {
+    color: #0f172a;
+}
+/* github */
+
+.github-link{
+    font-size: 25px;
+    color: #000;
+    transition: 0.3s;
+}
+
+.github-link:hover{
+    color: #4078c0;
+    transform: scale(1.1);
+}
+
+/* linkedin */
+
+.linkedin-link{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-color: #0A66C2; 
+    color: white;
+    font-size: 15px;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50%; 
+    margin-top: 5px;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.linkedin-link:hover{
+    transform: scale(1.1);
+    background-color: #084298; 
+}
+
+
+.linkedin-link:hover{
+    color: #084298;
+    transform: scale(1.1);
+}
+/* whatsapp*/
+.whatsapp-link{
+    font-size: 25px;
+    color: #25D366;
+    transition: 0.3s;
+}
+
+.whatsapp-link:hover{
+    transform: scale(1.1);
+    color: #1ebe5d;
+}
+
+/* facebook */
+.facebook-link{
+    font-size: 25px;
+    color: #1877f2;
+    transition: 0.3s;
+}
+
+.facebook-link:hover{
+    transform: scale(1.1);
+    color: #145dbf;
+}
+
+
+
+.collapse{
+    margin-left: 300px;
+}
+
+.navbar:hover{
+        color: coral;
+
+}
+footer .l{
+    margin-left: 570px;
+    
+}
+span:hover{
+    color: chocolate;
+}
+li:hover{
+    color: #007bff;
+}
+
+/* JavaScript Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.slide-in-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.slide-in-left.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.slide-in-right {
+    opacity: 0;
+    transform: translateX(50px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.slide-in-right.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.progress-bar.animate {
+    width: 0;
+    transition: width 2s ease;
+}
+
+.progress-bar.animate.html {
+    width: 100%;
+}
+
+.progress-bar.animate.css {
+    width: 95%;
+}
+
+.progress-bar.animate.bootstrap {
+    width: 85%;
+}
+
+.progress-bar.animate.js {
+    width: 80%;
+}
+
+/* Project Card Animations */
+.card-animation {}
+
+/* Media Queries for Responsiveness */
+
+/* Tablet Styles */
+@media (max-width: 1024px) {
+    .m1 {
+        margin-left: 50px;
+    }
+
+    .l {
+        margin-left: 150px;
+    }
+
+    .nour {
+        padding: 200px;
+        height: 100vmin;
+    }
+
+    .big {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    .v {
+        margin: 200px 0;
+    }
+
+    .no {
+        width: 350px;
+        height: 500px;
+    }
+
+    #card img, .card2 img {
+        width: 400px;
+    }
+
+    .skills {
+        width: 80%;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+    nav {
+        width: 95%;
+    }
+
+    .m1 {
+        margin-left: 20px;
+        margin-top: 40px;
+    }
+
+    .m {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .l {
+        margin-left: 0;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nour {
+        padding: 100px 20px;
+        height: 80vmin;
+        text-align: center;
+    }
+
+    .nour h1 {
+        font-size: 2rem;
+    }
+
+    .nour p {
+        font-size: 1rem;
+    }
+
+    .big {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+        gap: 20px;
+    }
+
+    .v {
+        margin: 100px 0;
+        text-align: center;
+    }
+
+    .v1, .v2 {
+        margin-bottom: 20px;
+    }
+
+    .no {
+        width: 280px;
+        height: 400px;
+    }
+
+    .skills {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .skill1, .skill2, .skill3, .skill4 {
+        margin-bottom: 20px;
+    }
+
+    #card, .cerd2 {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #card img, .card2 img {
+        width: 300px;
+    }
+
+    .uoi {
+        padding: 20px;
+    }
+
+    .pro {
+        margin-top: 0;
+    }
+
+    #footer {
+        margin-top: 100px;
+    }
+
+    footer .l {
+        margin-left: 0;
+        justify-content: center;
+    }
+
+    .collapse {
+        margin-left: 0;
+    }
+}
